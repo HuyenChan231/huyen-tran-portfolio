@@ -221,7 +221,6 @@ export function renderPortfolioHtml(data: PortfolioData): string {
       <article class="community-item">
         <h3 class="item-title">${esc(com.role)}</h3>
         <p class="exp-company">${esc(com.organization)}</p>
-        ${com.summary ? `<p class="exp-para">${esc(com.summary)}</p>` : ""}
         <div class="community-photos">
           ${com.photos
             .map(

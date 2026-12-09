@@ -278,8 +278,6 @@ export const PORTFOLIO_DATA: PortfolioData = {
     {
       role: "Leader, External Affairs Department",
       organization: "International University Student Council",
-      summary:
-        "Developed sponsorship proposals, negotiated corporate partnerships, and led external-relations activities coordinating organizational and corporate stakeholders for student events, volunteer trips, and academic workshops.",
       photos: [
         {
           label: "Photo 1",
@@ -298,8 +296,6 @@ export const PORTFOLIO_DATA: PortfolioData = {
     {
       role: "Vice President",
       organization: "Charity Office of Student Services, International University",
-      summary:
-        "Led a team of more than 50 members in coordinating charitable initiatives for orphanages, care homes, older adults without family support, and people with disabilities across southern Vietnam, while developing sponsorship proposals and corporate partnerships.",
       photos: [
         {
           label: "Photo 3",

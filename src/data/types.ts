@@ -86,7 +86,6 @@ export interface CommunityPhotoSlot {
 export interface CommunityItem {
   role: string;
   organization: string;
-  summary?: string;
   photos: [CommunityPhotoSlot, CommunityPhotoSlot];
 }
 
