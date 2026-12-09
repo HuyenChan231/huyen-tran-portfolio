@@ -86,6 +86,7 @@ export interface CommunityPhotoSlot {
 export interface CommunityItem {
   role: string;
   organization: string;
+  summary?: string;
   photos: [CommunityPhotoSlot, CommunityPhotoSlot];
 }
 
@@ -118,6 +119,8 @@ export interface PortfolioData {
     email: string;
     linkedinDisplay: string;
     linkedinUrl: string;
+    githubDisplay?: string;
+    githubUrl?: string;
   };
   profile: string;
   metrics: MetricItem[];

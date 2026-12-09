@@ -13,9 +13,11 @@ export const PORTFOLIO_DATA: PortfolioData = {
     email: "khanhhuyen.august@gmail.com",
     linkedinDisplay: "linkedin.com/in/tran-vo-khanh-huyen",
     linkedinUrl: "https://www.linkedin.com/in/tran-vo-khanh-huyen",
+    githubDisplay: "github.com/HuyenChan231",
+    githubUrl: "https://github.com/HuyenChan231",
   },
   profile:
-    "Currently, I am pursuing a master’s degree in Industrial Engineering in Finland. I am a tech-savvy and customer-centric professional with experience in B2B client relationships and e-commerce SaaS customer success. I am adept at managing high volume client communications, complex B2B accounts, and translating customer insights into actionable product and process improvements.",
+    "Currently, I am pursuing a master’s degree in Industrial Engineering in Finland. I am a tech-savvy and customer-centric professional with experience in B2B client relationships and e-commerce SaaS customer success. I am able to manage high-volume client communications, B2B accounts, and translate customer insights into actionable product and process improvements.",
   metrics: [
     {
       value: "35%",
@@ -66,7 +68,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       logoPath: "./logo-qima.svg",
       logoAlt: "QIMA logo",
       role: "Key Account Specialist",
-      period: "Dec 2022 – July 2023",
+      period: "Dec 2022 – Dec 2024",
       location: "Vietnam",
       domains: ["International Quality Control", "Factory Audits", "Root-Cause Analysis", "ESG Compliance"],
       paragraphs: [
@@ -276,6 +278,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
     {
       role: "Leader, External Affairs Department",
       organization: "International University Student Council",
+      summary:
+        "Developed sponsorship proposals, negotiated corporate partnerships, and led external-relations activities coordinating organizational and corporate stakeholders for student events, volunteer trips, and academic workshops.",
       photos: [
         {
           label: "Photo 1",
@@ -294,6 +298,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
     {
       role: "Vice President",
       organization: "Charity Office of Student Services, International University",
+      summary:
+        "Led a team of more than 50 members in coordinating charitable initiatives for orphanages, care homes, older adults without family support, and people with disabilities across southern Vietnam, while developing sponsorship proposals and corporate partnerships.",
       photos: [
         {
           label: "Photo 3",

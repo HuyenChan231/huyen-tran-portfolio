@@ -20,7 +20,7 @@ export function renderPortfolioHtml(data: PortfolioData): string {
     },
     email: `mailto:${data.contact.email}`,
     telephone: data.contact.phoneDisplay,
-    sameAs: [data.contact.linkedinUrl],
+    sameAs: [data.contact.linkedinUrl, ...(data.contact.githubUrl ? [data.contact.githubUrl] : [])],
     affiliation: {
       "@type": "CollegeOrUniversity",
       name: "University of Vaasa",
@@ -221,6 +221,7 @@ export function renderPortfolioHtml(data: PortfolioData): string {
       <article class="community-item">
         <h3 class="item-title">${esc(com.role)}</h3>
         <p class="exp-company">${esc(com.organization)}</p>
+        ${com.summary ? `<p class="exp-para">${esc(com.summary)}</p>` : ""}
         <div class="community-photos">
           ${com.photos
             .map(
@@ -320,6 +321,8 @@ export function renderPortfolioHtml(data: PortfolioData): string {
             <a href="${esc(data.contact.phoneHref)}">${esc(data.contact.phoneDisplay)}</a>
             <span class="meta-dot" aria-hidden="true">·</span>
             <a href="${esc(data.contact.linkedinUrl)}" target="_blank" rel="noopener noreferrer">${esc(data.contact.linkedinDisplay)}</a>
+            ${data.contact.githubUrl && data.contact.githubDisplay ? `<span class="meta-dot" aria-hidden="true">·</span>
+            <a href="${esc(data.contact.githubUrl)}" target="_blank" rel="noopener noreferrer">${esc(data.contact.githubDisplay)}</a>` : ""}
           </div>
         </div>
 
