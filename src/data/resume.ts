@@ -123,7 +123,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
         {
           eyebrow: "03 · My Contribution & Domain Ground Truth",
           heading: "Bridging IMEX domain compliance with honest AI evaluation",
-          text: "Co-owned domain evaluation design (evaluation/domain/) — authoring and reviewing labeled food-product HS classification cases (including easily confused codes and exclusions), product attribute sheets, C/O origin scenarios, bilingual IMEX glossaries, specialist assistant queries, and supplier follow-up letter templates with a held-out cross-check split. Supported full OCR benchmark evaluation (lightonocr3-1b+orient) across 2,484 synthetic images from 621 source pages (95.6% reference value retrieval; 1.7% CER on real customs notices).",
+          text: "Co-owned domain evaluation design (evaluation/domain/) — authoring and reviewing labeled food-product HS classification cases (including easily confused codes and exclusions), product attribute sheets, C/O origin scenarios, bilingual IMEX glossaries, specialist assistant queries, and supplier follow-up letter templates with a held-out cross-check split. Supported full OCR benchmark evaluation (lightonocr3-1b+orient) across 2,484 synthetic images from 621 source pages (95.6% reference value retrieval; 1.7% CER on real customs notices). The linked public repository is a sanitized architecture mirror with all client and enterprise data removed.",
         },
       ],
       pipeline: [
@@ -181,8 +181,8 @@ export const PORTFOLIO_DATA: PortfolioData = {
         { name: "GenAI Fund", logoPath: "./logo-genaifund.png" },
       ],
       focus: "Contract-First Architecture · Multi-Agent RAG · OCR Benchmarking · E31 & Form D C/O Traceability · Domain Evaluation",
-      repoUrl: "https://github.com/scoai-lab/Nestle-Document-Processing",
-      repoLabel: "View GitHub Repository",
+      repoUrl: "https://github.com/HuyenChan231/imex-coo-ai-traceability",
+      repoLabel: "View Sanitized GitHub Repo",
     },
   ],
   research: [
