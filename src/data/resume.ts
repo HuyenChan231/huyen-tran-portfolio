@@ -184,7 +184,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       ],
       focus: "Contract-First Architecture · Multi-Agent RAG · OCR Benchmarking · E31 & Form D C/O Traceability · Domain Evaluation",
       repoUrl: "https://github.com/HuyenChan231/imex-coo-ai-traceability",
-      repoLabel: "View Sanitized GitHub Repo",
+      repoLabel: "View GitHub Repo",
     },
   ],
   research: [
