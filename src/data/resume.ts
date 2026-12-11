@@ -17,7 +17,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
     githubUrl: "https://github.com/HuyenChan231",
   },
   profile:
-    "Currently, I am pursuing a master’s degree in Industrial Engineering in Finland. I am a tech-savvy and customer-centric professional with experience in B2B client relationships and e-commerce SaaS customer success. I am able to manage high-volume client communications, B2B accounts, and translate customer insights into actionable product and process improvements.",
+    "Currently, I am pursuing a master’s degree in Industrial Engineering in Finland. I am a tech-savvy and customer-centric professional with experience in B2B Stakeholder Management and Industrial Engineering & Supply Chain. I am able to manage high-volume client communications, B2B accounts, and translate customer insights into actionable product and process improvements.",
   metrics: [
     {
       value: "35%",
@@ -35,7 +35,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       context: "Tested across 2,484 synthetic images from 621 import–export pages",
     },
     {
-      value: "4.2 / 5.0",
+      value: "4.11 / 5.0",
       label: "Master’s GPA",
       context: "MSc Industrial Engineering & Management, University of Vaasa",
     },
@@ -45,7 +45,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       organization: "SCOAI – Supply Chain Optimization and AI Lab",
       logoPath: "./logo-scoai.svg",
       logoAlt: "SCOAI Lab logo",
-      role: "Research Intern",
+      role: "Internship - Research",
       period: "May – Dec 2026",
       location: "Vietnam",
       domains: ["Agentic AI Workflows", "Demand Forecasting", "Document Traceability"],
@@ -91,7 +91,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       organization: "GalaxyOne",
       logoPath: "./logo-galaxyone.svg",
       logoAlt: "GalaxyOne logo",
-      role: "Operations Intern",
+      role: "Internship - Operation",
       period: "Jul – Oct 2021",
       location: "Vietnam",
       domains: ["Last-Mile Logistics", "Warehouse Planning", "3PL Coordination"],
@@ -211,7 +211,7 @@ export const PORTFOLIO_DATA: PortfolioData = {
       logoPath: "./logo-vaasa.svg",
       logoAlt: "University of Vaasa logo",
       degree: "Master’s in Industrial Engineering and Management",
-      gpa: "GPA: 4.2 / 5.0",
+      gpa: "GPA: 4.11 / 5.0",
       period: "Sep 2025 – Present",
       location: "Finland",
       note: "Expected completion in April 2027",
